@@ -97,7 +97,7 @@
 
       const meta = document.createElement("small");
       meta.textContent =
-        `${d.store} · ₹${d.price} · ${d.is_active ? "Published" : "Draft"}`;
+      `${d.store} - ₹${d.price} - ${d.is_active ? "Published" : "Draft"}`;
 
       const actions = document.createElement("div");
       actions.className = "actions";
